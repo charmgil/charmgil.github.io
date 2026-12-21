@@ -94,8 +94,11 @@ I am also interested in: (4) AI/ICT for Korean unification studies and data-driv
 
 
 #### Domestic venues
-* Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong. An Internal Analysis of Large Language Models for Conceptual Metaphor Judgment in Korean Informal Discourse. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. *(to appear)*
-* Seonghyun Lee, Heewon Jung, Doohee Chung, Charmgil Hong. Analysis of Self-Reported News Use and Behavioral Sensitivity in Large Language Model Price Forecasting. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. *(to appear)*
+* Heeseo Jeong, Charmgil Hong. Interpretable ADMET Prediction via Molecular Retrieval and Similarity-Weighted Aggregation. Journal of KIISE. 2027. *(to appear)*
+
+<!--2026-->
+* Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong. An Internal Analysis of Large Language Models for Conceptual Metaphor Judgment in Korean Informal Discourse. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. <span class="res">[Paper](https://koreascience.kr/article/CFKO202630050451533.view)
+* Seonghyun Lee, Heewon Jung, Doohee Chung, Charmgil Hong. Analysis of Self-Reported News Use and Behavioral Sensitivity in Large Language Model Price Forecasting. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. <span class="res">[Paper](https://koreascience.kr/article/CFKO202630154054099.view)
 * Soyeon Park, Charmgil Hong. Vision-Language Model-Based In-Hospital Mortality
 Prediction Using Chest X-rays and Temporal EHR Tokens. Korea Computer Congress (KCC). 2026. <span class="res">[Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929636){:target="_blank"}</span>
 * Yujin Kim, Seoeun Park, Charmgil Hong. DDI-Aware Medication Recommendation
@@ -165,15 +168,16 @@ Using Multimodal Molecular Representations. Korea Computer Congress (KCC). 2026.
 
 
 ## Non-archival Workshops/Symposiums <!--Workshops/Symposiums-->
-* Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong. How Language Models Judge Metaphor in Korean Restaurant Reviews. Joint Workshop on Linguistics and Language Processing (JWLLP) at PACLIC. 2026. *(to appear)*
-* Soyeon Park, Charmgil Hong. When Source Is Implicit: Caption Provenance and Text Reliance in Vision-Language Models. Joint Workshop on Linguistics and Language Processing (JWLLP) at PACLIC. 2026. *(to appear)*
-* Seonghyun Lee, Heewon Jung, Doohee Chung, Charmgil Hong. Do Linguistic Responses to News Align with Numerical Forecasts in Large Language Models? Joint Workshop on Linguistics and Language Processing (JWLLP) at PACLIC. 2026. *(to appear)*
-* Soyeon Park, Charmgil Hong. Cross-Modal Feedback for In-Hospital Mortality Prediction. Korean Society of Medical Informatics, Fall. 2026. *(to appear)*
-* Yujin Kim, Charmgil Hong. A Precedent-Guided Agentic System for Side-Effect-Aware Drug Redesign. Korean Society of Medical Informatics, Fall. 2026. *(to appear)*
-* Seoeun Park, Yujin Kim, Toohyun Cho, Charmgil Hong. DFT-Informed Molecular Graph Pretraining for ADMET Prediction. Korean Society of Medical Informatics, Fall. 2026. *(to appear)*
-* Soyeon Park, Charmgil Hong. Reflections on Reliance on Medical AI and Human Responsibility. Annual Conference of Korea Association for Christian Scholarship. 2026. *(to appear)*
-* Yujin Kim, Charmgil Hong. Should AI Always Give Humans What They Want? Rethinking AI Alignment through a Christian Understanding of the Fall. Annual Conference of Korea Association for Christian Scholarship. 2026. *(to appear)*
-* Gyuho Han, Charmgil Hong. Data-Driven Analysis of Korean Church Sermons Using AI and Natural Language Processing. Annual Conference of Korea Association for Christian Scholarship. 2026. *(to appear)*
+* Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong. How Language Models Judge Metaphor in Korean Restaurant Reviews. Joint Workshop on Linguistics and Language Processing (JWLLP) at PACLIC. 2026.
+* Soyeon Park, Charmgil Hong. When Source Is Implicit: Caption Provenance and Text Reliance in Vision-Language Models. Joint Workshop on Linguistics and Language Processing (JWLLP) at PACLIC. 2026.
+* Seonghyun Lee, Heewon Jung, Doohee Chung, Charmgil Hong. Do Linguistic Responses to News Align with Numerical Forecasts in Large Language Models? Joint Workshop on Linguistics and Language Processing (JWLLP) at PACLIC. 2026.
+* Soyeon Park, Charmgil Hong. Cross-Modal Feedback for In-Hospital Mortality Prediction. Korean Society of Medical Informatics, Fall. 2026. 
+* Yujin Kim, Charmgil Hong. A Precedent-Guided Agentic System for Side-Effect-Aware Drug Redesign. Korean Society of Medical Informatics, Fall. 2026. 
+* Seoeun Park, Yujin Kim, Toohyun Cho, Charmgil Hong. DFT-Informed Molecular Graph Pretraining for ADMET Prediction. Korean Society of Medical Informatics, Fall. 2026.
+* Soyeon Park, Charmgil Hong. arly Prediction of Remaining ICU Length of Stay Using Variable-Wise Wavelet Spectrograms. Korea Database Conference (KDBC). 2026.
+* Soyeon Park, Charmgil Hong. Reflections on Reliance on Medical AI and Human Responsibility. Annual Conference of Korea Association for Christian Scholarship. 2026.
+* Yujin Kim, Charmgil Hong. Should AI Always Give Humans What They Want? Rethinking AI Alignment through a Christian Understanding of the Fall. Annual Conference of Korea Association for Christian Scholarship. 2026.
+* Gyuho Han, Charmgil Hong. Data-Driven Analysis of Korean Church Sermons Using AI and Natural Language Processing. Annual Conference of Korea Association for Christian Scholarship. 2026.
 * Seoeun Park, Yujin Kim, Toohyun Cho, Charmgil Hong. Toward a Molecular Foundation Model for ADMET Prediction through DFT-Derived Electron Localization Function Pretraining. International Convention of the Pharmaceutical Society of Korea (PSK). 2026.
 * Soyeon Park, Charmgil Hong. Missingness as Signal: Channel-Independent Spectrogram Learning for Clinical Time Series Prediction. KDD 2026 Mining and Learning from Time Series (MILETS) Workshop. 2026. <span class="res">[Paper](https://arxiv.org/abs/2607.02944){:target="_blank"}</span>
 * Yujin Kim, Charmgil Hong. A Precedent-Guided Co-Scientist for Side-Effect-Aware Drug Redesign. ICML 2026 AI for Science Workshop. 2026. <span class="res">[Paper](https://arxiv.org/abs/2607.02938){:target="_blank"}</span>
