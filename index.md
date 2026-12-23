@@ -97,7 +97,7 @@ I am also interested in: (4) AI/ICT for Korean unification studies and data-driv
 * Heeseo Jeong, Charmgil Hong. Interpretable ADMET Prediction via Molecular Retrieval and Similarity-Weighted Aggregation. Journal of KIISE. 2027. *(to appear)*
 
 <!--2026-->
-* Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong. An Internal Analysis of Large Language Models for Conceptual Metaphor Judgment in Korean Informal Discourse. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. <span class="res">[Paper](https://koreascience.kr/article/CFKO202630050451533.view)
+* Yunseong Choi, Seulkee Park, Jong-Bok Kim, Charmgil Hong. An Internal Analysis of Large Language Models for Conceptual Metaphor Judgment in Korean Informal Discourse. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. <span class="award">*Best Presentation Paper Award*</span> <span class="res">[Paper](https://koreascience.kr/article/CFKO202630050451533.view)
 * Seonghyun Lee, Heewon Jung, Doohee Chung, Charmgil Hong. Analysis of Self-Reported News Use and Behavioral Sensitivity in Large Language Model Price Forecasting. Annual Conference on Human & Cognitive Language Technology (HCLT). 2026. <span class="res">[Paper](https://koreascience.kr/article/CFKO202630154054099.view)
 * Soyeon Park, Charmgil Hong. Vision-Language Model-Based In-Hospital Mortality
 Prediction Using Chest X-rays and Temporal EHR Tokens. Korea Computer Congress (KCC). 2026. <span class="res">[Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929636){:target="_blank"}</span>
